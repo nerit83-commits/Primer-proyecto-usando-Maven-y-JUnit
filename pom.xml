@@ -76,3 +76,11 @@
     </pluginManagement>
   </build>
 </project>
+
+<div class="gitignore"></div>
+- --- IGNORE ---
+<div class="vscode"/>
+- --- IGNORE ---
+<target/>
+
+
