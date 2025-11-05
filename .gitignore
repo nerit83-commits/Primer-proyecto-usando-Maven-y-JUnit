@@ -1,0 +1,28 @@
+# Maven
+/target/
+
+# IDEs and editors
+/.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Build / output
+*.class
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+
+# Others
+/out/
+/build/
+
+# Keep jar artifacts tracked if you intentionally put them in repo (uncomment if needed)
+# !/target/**/*.jar
